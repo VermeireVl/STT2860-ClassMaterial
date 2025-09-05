@@ -1,0 +1,59 @@
+---
+title: "Getting to know R studio"
+author: "Viktor Vermeire"
+output: pdf_document
+date: "2025-09-03"
+---
+
+## R Markdown
+
+**R Markdown** provides an easy way to produce rich, fully-documented,
+reproducible analyses.
+
+- It allows users to share a single file containing
+    - all of the comments,
+    - R code, and
+    - metadata needed to reproduce the analysis from beginning to end.
+- R Markdown allows you to
+    - combine chunks of R code with Markdown text and produce a nicely
+formatted HTML, PDF, or Word file,
+    - without having to know any HTML or LaTeX code or fuss with getting
+the formatting just right in a Microsoft Word DOCX file.
+
+I think you’ll be pleasantly surprised at how easy it is to write an R
+Markdown document once you get the hang of it
+
+## Create New R Markdown File
+
+To open a new file, click on the little green plus on the upper left hand and
+select R Markdown; see Figure below.
+
+```{r}
+knitr::include_graphics("how_to_open_rmd.png")
+```
+
+##Create New R Markdown File
+
+Let’s make some changes to the R Markdown file you just opened
+
+- First, change the title of the lab at the top to “Getting to Know
+RStudio.”
+- Second, add an author line, and insert your name. You need quotation
+marks!
+- Third, delete everything in the document after line 6.
+- Forth, let’s save this as **first_rmarkdown.Rmd**.
+- Edit the file to recreate the last three pages of this lecture slides. Note:
+
+Use ## for headers.
+After editing the file you **Knit** to your desired output format (HTML, PDF,
+or Word file).
+
+##Equations
+
+- If you’d like nice mathematical formulas in your document, you can
+add them between two dollar signs.
+- Now let us do the following in our first_rmarkdown.Rmd file.
+    - Add another second level header: Equations
+    - Type: $y = mx + b$  `r 7*14`
+    
+    
